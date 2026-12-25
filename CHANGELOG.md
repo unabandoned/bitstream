@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.3.1](https://github.com/unabandoned/bitstream/compare/bitstream-v4.3.0...bitstream-v4.3.1) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#23](https://github.com/unabandoned/bitstream/issues/23)) ([cc12385](https://github.com/unabandoned/bitstream/commit/cc12385f7edde54ebdb00757cebac009487c764a))
+
 ## [4.3.0](https://github.com/unabandoned/bitstream/compare/bitstream-v4.2.2...bitstream-v4.3.0) (2026-10-08)
 
 
